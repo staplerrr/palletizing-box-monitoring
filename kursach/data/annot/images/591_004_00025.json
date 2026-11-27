@@ -1,0 +1,186 @@
+{
+ "version": "5.2.1",
+ "flags": {},
+ "shapes": [
+  {
+   "label": "box",
+   "points": [
+    [
+     250.6,
+     468.6
+    ],
+    [
+     340.6,
+     606.4
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     329.5,
+     454.4
+    ],
+    [
+     426.2,
+     598.5
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     384.8,
+     0.0
+    ],
+    [
+     504.8,
+     91.6
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1600.6,
+     667.7
+    ],
+    [
+     1702.9,
+     749.8
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1586.6,
+     601.3
+    ],
+    [
+     1688.1,
+     672.7
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1138.7,
+     0.0
+    ],
+    [
+     1215.2,
+     44.3
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1561.1,
+     475.3
+    ],
+    [
+     1663.7,
+     544.2
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1575.5,
+     538.7
+    ],
+    [
+     1677.2,
+     606.9
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1125.8,
+     36.4
+    ],
+    [
+     1202.1,
+     91.7
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1063.1,
+     28.3
+    ],
+    [
+     1128.5,
+     85.8
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  },
+  {
+   "label": "box",
+   "points": [
+    [
+     1077.2,
+     0.0
+    ],
+    [
+     1139.3,
+     32.8
+    ]
+   ],
+   "group_id": null,
+   "shape_type": "rectangle",
+   "flags": {}
+  }
+ ],
+ "imagePath": "591_004_00025.jpg",
+ "imageData": null,
+ "imageHeight": 1140,
+ "imageWidth": 2160
+}

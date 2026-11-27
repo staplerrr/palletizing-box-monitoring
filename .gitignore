@@ -1,0 +1,44 @@
+# окружение и IDE
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# исходные видео и кадры — слишком большие для git
+dataset/
+AnyLabeling/
+tools/
+*.avi
+*.mp4
+kursach/data/yolo/
+kursach/data/seed/
+kursach/data/annot/_tmp/
+kursach/data/annot/seed/
+kursach/data/annot/prelabel/
+kursach/data/annot/prelabel_snapshot/
+kursach/data/annot/qa/
+kursach/data/annot/_backup/
+kursach/data/annot/_*.jpg
+kursach/data/annot/images/*.jpg
+kursach/out/baseline_vis/
+
+# промежуточные веса
+yolov8n.pt
+kursach/yolov8n.pt
+kursach/runs/prelabel_v1/
+kursach/runs/prelabel_v2/
+kursach/runs/prelabel_v3/
+kursach/runs/final_v1/weights/last.pt
+
+# пояснительная записка и документы оформления
+*.docx
+*.doc
+*.pdf
+
+# служебное
+*.log
+Thumbs.db
+desktop.ini
+
+kursach/runs/detect/
+kursach/runs/smoke/

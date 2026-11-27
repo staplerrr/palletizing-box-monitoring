@@ -1,0 +1,28 @@
+{
+  "weights": "D:\\kursach\\kursach\\runs\\final_v1\\weights\\best.pt",
+  "args": {
+    "model": "yolov8n.pt",
+    "epochs": 150,
+    "imgsz": 1280,
+    "batch": 4,
+    "name": "final_v1",
+    "patience": 40,
+    "resume": false
+  },
+  "metrics": {
+    "val": {
+      "precision": 0.965372113013712,
+      "recall": 0.945631067961165,
+      "mAP50": 0.9747229283157826,
+      "mAP50_95": 0.7221591960543522,
+      "images": 1
+    },
+    "test": {
+      "precision": 0.9380070747788193,
+      "recall": 0.8662551440329218,
+      "mAP50": 0.9104028289172791,
+      "mAP50_95": 0.6137896391649031,
+      "images": 1
+    }
+  }
+}

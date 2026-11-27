@@ -1,0 +1,7 @@
+# Датасет «короба в буфере паллетизации». Сгенерировано scripts/03_build_dataset.py
+path: D:/kursach/kursach/data/yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: box

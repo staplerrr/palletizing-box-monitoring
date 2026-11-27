@@ -1,0 +1,105 @@
+{
+  "version": "4.3.3",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          334.33385774842424,
+          11.069402812177827
+        ],
+        [
+          458.01802907529657,
+          11.069402812177827
+        ],
+        [
+          458.01802907529657,
+          92.63889214602911
+        ],
+        [
+          334.33385774842424,
+          92.63889214602911
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          1130.296253405665,
+          0.6464664135736555
+        ],
+        [
+          1205.8861187829439,
+          0.6464664135736555
+        ],
+        [
+          1205.8861187829439,
+          84.21595574742489
+        ],
+        [
+          1130.296253405665,
+          84.21595574742489
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          1055.1497004704179,
+          -5.343345564712543
+        ],
+        [
+          1130.7395658476967,
+          -5.343345564712543
+        ],
+        [
+          1130.7395658476967,
+          78.22614376913869
+        ],
+        [
+          1055.1497004704179,
+          78.22614376913869
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0
+    }
+  ],
+  "imagePath": "591_002_00036.jpg",
+  "imageData": null,
+  "imageHeight": 1140,
+  "imageWidth": 2160,
+  "description": ""
+}

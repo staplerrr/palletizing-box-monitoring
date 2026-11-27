@@ -1,0 +1,45 @@
+{
+  "split": "val",
+  "summary": {
+    "total": {
+      "n_frames": 7,
+      "gt_mean": 14.57,
+      "pred_mean": 8.57,
+      "MAE": 12.57,
+      "RMSE": 17.61,
+      "acc_pm1": 0.0,
+      "MAPE_pct": 119.9,
+      "bias": -6.0
+    },
+    "Z1_infeed": {
+      "n_frames": 7,
+      "gt_mean": 0.43,
+      "pred_mean": 2.86,
+      "MAE": 2.43,
+      "RMSE": 2.75,
+      "acc_pm1": 0.286,
+      "MAPE_pct": 266.7,
+      "bias": 2.43
+    },
+    "Z2_center": {
+      "n_frames": 7,
+      "gt_mean": 2.29,
+      "pred_mean": 4.43,
+      "MAE": 3.29,
+      "RMSE": 3.36,
+      "acc_pm1": 0.0,
+      "MAPE_pct": 190.0,
+      "bias": 2.14
+    },
+    "Z3_stack": {
+      "n_frames": 7,
+      "gt_mean": 11.86,
+      "pred_mean": 1.29,
+      "MAE": 10.57,
+      "RMSE": 17.71,
+      "acc_pm1": 0.571,
+      "MAPE_pct": 48.0,
+      "bias": -10.57
+    }
+  }
+}

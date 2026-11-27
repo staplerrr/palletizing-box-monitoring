@@ -1,0 +1,47 @@
+{
+  "weights": "runs\\final_v1\\weights\\best.pt",
+  "split": "test",
+  "conf": 0.35,
+  "summary": {
+    "total": {
+      "n_frames": 14,
+      "gt_mean": 34.71,
+      "pred_mean": 33.57,
+      "MAE": 2.14,
+      "RMSE": 3.23,
+      "acc_pm1": 0.5,
+      "MAPE_pct": 12.4,
+      "bias": -1.14
+    },
+    "Z1_infeed": {
+      "n_frames": 14,
+      "gt_mean": 2.57,
+      "pred_mean": 2.71,
+      "MAE": 0.29,
+      "RMSE": 0.53,
+      "acc_pm1": 1.0,
+      "MAPE_pct": 21.2,
+      "bias": 0.14
+    },
+    "Z2_center": {
+      "n_frames": 14,
+      "gt_mean": 4.21,
+      "pred_mean": 4.43,
+      "MAE": 0.36,
+      "RMSE": 0.6,
+      "acc_pm1": 1.0,
+      "MAPE_pct": 18.0,
+      "bias": 0.21
+    },
+    "Z3_stack": {
+      "n_frames": 14,
+      "gt_mean": 27.93,
+      "pred_mean": 26.43,
+      "MAE": 1.79,
+      "RMSE": 3.01,
+      "acc_pm1": 0.571,
+      "MAPE_pct": 7.4,
+      "bias": -1.5
+    }
+  }
+}

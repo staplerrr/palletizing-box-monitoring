@@ -1,0 +1,291 @@
+{
+  "version": "4.3.3",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          391.5076656997428,
+          2.6325080148442055
+        ],
+        [
+          507.6882863015411,
+          2.6325080148442055
+        ],
+        [
+          507.6882863015411,
+          84.41328005856784
+        ],
+        [
+          391.5076656997428,
+          84.41328005856784
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          288.9571737718989,
+          1.2815617612230028
+        ],
+        [
+          388.85861195336446,
+          1.2815617612230028
+        ],
+        [
+          388.85861195336446,
+          84.41328005856784
+        ],
+        [
+          288.9571737718989,
+          84.41328005856784
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          1128.07465395086,
+          35.00041523005556
+        ],
+        [
+          1204.7720099123278,
+          47.41721651497866
+        ],
+        [
+          1197.529323788604,
+          92.15457382639285
+        ],
+        [
+          1120.831967827136,
+          79.73777254146972
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0.16050092438799268
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          1145.059065245482,
+          -3.8580294489433413
+        ],
+        [
+          1218.5532285751976,
+          8.04019585787461
+        ],
+        [
+          1212.4047211944517,
+          46.018919072637274
+        ],
+        [
+          1138.910557864736,
+          34.120693765819304
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0.16050092438799268
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          1064.8232539007065,
+          1.5961497936539448
+        ],
+        [
+          1137.9194740353155,
+          1.3344005220867814
+        ],
+        [
+          1138.0305266030957,
+          32.34699090054409
+        ],
+        [
+          1064.9343064684865,
+          32.608740172111254
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 6.279604435934643
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          1057.7683240645567,
+          27.489994494700134
+        ],
+        [
+          1129.4817753323919,
+          38.33046406567601
+        ],
+        [
+          1122.909392877777,
+          81.80904456319588
+        ],
+        [
+          1051.195941609942,
+          70.96857499221998
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0.15002783128865183
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          982.4252507237568,
+          22.244725762806404
+        ],
+        [
+          1054.138701991592,
+          33.08519533378228
+        ],
+        [
+          1047.566319536977,
+          76.56377583130215
+        ],
+        [
+          975.8528682691422,
+          65.72330626032625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0.15002783128865183
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          908.3802848757146,
+          13.754188299018885
+        ],
+        [
+          980.0937361435496,
+          24.594657869994762
+        ],
+        [
+          973.5213536889347,
+          68.07323836751463
+        ],
+        [
+          901.8079024210999,
+          57.232768796538736
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0.15002783128865183
+    },
+    {
+      "review_status": "pending",
+      "label": "box",
+      "score": null,
+      "points": [
+        [
+          854.7031652191816,
+          9.089696627384164
+        ],
+        [
+          905.3997165491287,
+          16.753174152585956
+        ],
+        [
+          897.8399469875786,
+          66.76366147499807
+        ],
+        [
+          847.1433956576316,
+          59.100183949796275
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rotation",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "direction": 0.15002783128865183
+    }
+  ],
+  "imagePath": "591_942_00029.jpg",
+  "imageData": null,
+  "imageHeight": 1140,
+  "imageWidth": 2160,
+  "description": ""
+}
